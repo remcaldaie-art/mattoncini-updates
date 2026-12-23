@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "1.9.1",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v1.9.1/Mattoncini.apk",
-  "sha256": "61ec7fee664dc1fe9d07aa97cbff3a1fa7289388877085b563c5d7ea7d3baded",
-  "notes": "Riconosce anche le repliche compatibili (es. AliExpress) ignorando gli adesivi modificati."
+  "versionCode": 21,
+  "versionName": "1.9.2",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v1.9.2/Mattoncini.apk",
+  "sha256": "104154ab4eaffc8f878b824ab4452119c28bef130e92a02fb308dd9aee6653be",
+  "notes": "Collegati tutti i tasti (Apri istruzioni LEGO, Vedi pezzi, + Altre foto) anche dopo il riconoscimento di un modello già montato."
 }
