@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "1.9.3",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v1.9.3/Mattoncini.apk",
-  "sha256": "307d468c5dd700522fcecd50a86427034fdac77e937b7f697974dda622e76f37",
-  "notes": "Fino a 80 progetti subito visibili con foto compatte (100% in cima); tocca una scheda per istruzioni e pezzi mancanti, più Alternative 100% su Rebrickable."
+  "versionCode": 23,
+  "versionName": "1.9.4",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v1.9.4/Mattoncini.apk",
+  "sha256": "e5b7dac86b1cf75eccdf6121fd44bf1eb601af719f89e23f7e7ac7ec554fd817",
+  "notes": "Figure dei pezzi LEGO aggiunte accanto a ogni pezzo mancante nella finestra dei dettagli."
 }
