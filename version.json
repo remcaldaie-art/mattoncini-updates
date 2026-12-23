@@ -1,7 +1,1 @@
-{
-  "versionCode": 12,
-  "versionName": "1.7.0",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v1.7.0/Mattoncini.apk",
-  "sha256": "2a2cfeb1e02458fa05f33d60163a9f62dfb6bc1d948e32fc3d700af9f03cd6c0",
-  "notes": "Database completo offline con 13.773 set LEGO reali (confronto istantaneo anche con colori diversi, in cima i set costruibili subito); nuova scansione foto che riquadra ogni singolo pezzo e lo identifica nel catalogo LEGO; libretti ufficiali LEGO in PDF scaricati in automatico."
-}
+{"versionCode":13,"versionName":"1.7.1","apkUrl":"https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v1.7.1/Mattoncini.apk","sha256":"7dbe09d78867e53d0d4be83792e431f59f4c730160abd5655956599d5ac65ec3","notes":"Scansione foto potenziata: divide automaticamente ogni foto in 4 riquadri ingranditi per riconoscere molti più pezzi da un mucchio grande (fino a 160 pezzi per foto), con migliore abbinamento al catalogo LEGO."}
