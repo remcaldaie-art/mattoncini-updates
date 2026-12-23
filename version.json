@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "1.8.1",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v1.8.1/Mattoncini.apk",
-  "sha256": "ac1a121c22618e3040f74b823dd80b51a901d645ea03e0236b0fefc5935ce2e8",
-  "notes": "Conteggio pezzi molto più affidabile: 2 riquadri alla volta con riprova automatica se uno fallisce, controllo aggiuntivo sull'intera foto per i pezzi sui bordi e meno fusioni tra pezzi vicini."
+  "versionCode": 18,
+  "versionName": "1.8.2",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v1.8.2/Mattoncini.apk",
+  "sha256": "3fc9eee72ebeb62aab5c5a7646f5d34b270c787215c8a95f69c8544ec97697df",
+  "notes": "Disegno e foto reale di ogni mattoncino nell'elenco pezzi (con nomi in italiano) e schermata «Cosa puoi costruire» tutta scorrevole con riepilogo compatto delle foto così i set disponibili sono sempre ben visibili."
 }
