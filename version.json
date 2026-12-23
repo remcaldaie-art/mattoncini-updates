@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "1.8.2",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v1.8.2/Mattoncini.apk",
-  "sha256": "3fc9eee72ebeb62aab5c5a7646f5d34b270c787215c8a95f69c8544ec97697df",
-  "notes": "Disegno e foto reale di ogni mattoncino nell'elenco pezzi (con nomi in italiano) e schermata «Cosa puoi costruire» tutta scorrevole con riepilogo compatto delle foto così i set disponibili sono sempre ben visibili."
+  "versionCode": 19,
+  "versionName": "1.9.0",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v1.9.0/Mattoncini.apk",
+  "sha256": "84b4dd75af216d37ec35fa7dfc3284db3efec6b69cadfa058a9619a06b912018",
+  "notes": "Nuova funzione «Foto a un modello già montato»: scatta 1-2 foto a una costruzione già fatta (es. una macchina) per riconoscere il set LEGO, caricare tutti i suoi pezzi esatti e vedere subito cosa puoi costruire in alternativa."
 }
