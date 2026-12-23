@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "1.7.3",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v1.7.3/Mattoncini.apk",
-  "sha256": "8d3afd80d9aec4dd88ecf1f8bbd3790f435ca3e28e064ef00a61ecd6d4978687",
-  "notes": "Sistemata la scelta dalla galleria: ora quando scegli una foto dalla galleria non si apre più la fotocamera sopra."
+  "versionCode": 16,
+  "versionName": "1.8.0",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v1.8.0/Mattoncini.apk",
+  "sha256": "88b555c65f44279d72c0b096df48168d2ae32907ce5369e07ff2aa6196236b9b",
+  "notes": "Grande ottimizzazione: scansione pezzi più veloce e precisa (10 in parallelo + controllo top-3 catalogo), verifica libretti LEGO 3-5x più rapida, elenco dei pezzi mancanti visibile su ogni proposta e aggiornamenti in-app istantanei."
 }
