@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "2.0.0",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.0.0/Mattoncini.apk",
-  "sha256": "4710b471088eb257d09bde5ca8bb928d73babded29cfa7b08da74d915485da2f",
-  "notes": "Multi-modello: fino a 6 foto di modelli già montati diversi, riconosciuti singolarmente e uniti in un unico elenco pezzi."
+  "versionCode": 26,
+  "versionName": "2.0.1",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.0.1/Mattoncini.apk",
+  "sha256": "73936036ff234519d5aca15fef6a28e704ed030218bcf5fcfb5b716584171d0f",
+  "notes": "Ordinati dal numero minore di pezzi mancanti (prima tutti i 100% dal più grande in giù)."
 }
