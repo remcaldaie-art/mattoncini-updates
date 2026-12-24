@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "1.9.4",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v1.9.4/Mattoncini.apk",
-  "sha256": "e5b7dac86b1cf75eccdf6121fd44bf1eb601af719f89e23f7e7ac7ec554fd817",
-  "notes": "Figure dei pezzi LEGO aggiunte accanto a ogni pezzo mancante nella finestra dei dettagli."
+  "versionCode": 24,
+  "versionName": "1.9.5",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v1.9.5/Mattoncini.apk",
+  "sha256": "19a98f67471f2482f9fe32bf8936a4736fb8642bdabd548a0057ec88277a140f",
+  "notes": "Zoom al tocco sulle figure dei pezzi LEGO ed esclusione dei fogli di adesivi dai pezzi mancanti."
 }
