@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "2.0.1",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.0.1/Mattoncini.apk",
-  "sha256": "73936036ff234519d5aca15fef6a28e704ed030218bcf5fcfb5b716584171d0f",
-  "notes": "Ordinati dal numero minore di pezzi mancanti (prima tutti i 100% dal più grande in giù)."
+  "versionCode": 27,
+  "versionName": "2.0.2",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.0.2/Mattoncini.apk",
+  "sha256": "bea059e6ba489c89b2061f69fce9b16ae0d132fea35aa8f0ada5ca42d5d315b2",
+  "notes": "Libretti LEGO sistemati, etichetta Libretto LEGO PDF sulle schede e filtro Solo con libretto LEGO."
 }
