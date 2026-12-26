@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "2.1.0",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.1.0/Mattoncini.apk",
-  "sha256": "f86cdd3c72b3742388ef27dae7f54d05ea7266d85ed7ef83d6252327018b1823",
-  "notes": "Novità 2.1.0: nuova grafica ispirata a LEGO Builder, ricerca set e scanner QR, Continua a costruire, griglia Temi, nuovo lettore libretti con slider e tasto Apri in LEGO Builder, e riconoscimento migliorato dei colori e pezzi dalle foto."
+  "versionCode": 33,
+  "versionName": "2.1.1",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.1.1/Mattoncini.apk",
+  "sha256": "8989af1117d52ffa4d0156a45d6ffc4afa4b5d3888268a9aa3e2b3e053d45f7b",
+  "notes": "Pulsanti diretti alle pagine esatte delle istruzioni su BrickInstructions, Brickset, Rebrickable (istruzioni e costruzioni alternative) e LegoBricksInstructions."
 }
