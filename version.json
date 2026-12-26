@@ -1,7 +1,7 @@
 {
-  "versionCode": 44,
-  "versionName": "2.4.3",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.4.3/Mattoncini.apk",
-  "sha256": "d63908057923f77eab09d585ea33ace0d8b29d3a3c254ff5d4caae6eea9f3edb",
-  "notes": "Novità 2.4.3: foto dei modelli molto più veloci da caricare grazie a miniature leggere, più download in parallelo e cache dedicata sul telefono."
+  "versionCode": 45,
+  "versionName": "2.4.4",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.4.4/Mattoncini.apk",
+  "sha256": "e39ec64e064ffd74f5beafd50527b6be518d52990841a2ca46a9c080c9974ea7",
+  "notes": "Novità 2.4.4: rimossi i fogli di adesivi dalla lista pezzi, tolto il mattoncino grigio generico per le foto mancanti, nomi dei pezzi tradotti in italiano e lista ordinata per quantità."
 }
