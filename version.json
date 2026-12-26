@@ -1,7 +1,7 @@
 {
-  "versionCode": 47,
-  "versionName": "2.4.6",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.4.6/Mattoncini.apk",
-  "sha256": "71fb3f54b08b8e4bb635c73e4c15ac745ae89ebf6b663efb01432c7b135e0781",
-  "notes": "Novità 2.4.6: tutti i tasti dell'app uniformati e riordinati, niente più tasti ovali giganti nelle schede dei set."
+  "versionCode": 48,
+  "versionName": "2.4.7",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.4.7/Mattoncini.apk",
+  "sha256": "dc7340faa1a8f8f12d844d4671fa2020f26d18e06894966b1f62d9fc2e57aa2c",
+  "notes": "Novità 2.4.7: set nei temi e in Esplora ordinati da quelli di cui hai più pezzi in alto; tasto per aggiungere i pezzi di un set spostato solo nel dettaglio con conferma."
 }
