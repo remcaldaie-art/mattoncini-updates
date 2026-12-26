@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "2.2.1",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.2.1/Mattoncini.apk",
-  "sha256": "6cdd3d43062cc7eeec67a0bf05e9454a841a4cdbebd586a0716e7073a31a3b77",
-  "notes": "Riconoscimento foto potenziato (rotazione, nitidezza, pagine fitte senza tagli, colori con luce di casa, lunghezza Technic vs quantità), foto pezzi e set reali con fallback completo, e ingrandimento interattivo con rotazione e zoom."
+  "versionCode": 37,
+  "versionName": "2.2.2",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.2.2/Mattoncini.apk",
+  "sha256": "3e0578d5ed515b1e7a6a2d77ac646ccd10cd7dbbe82109451e8540ea57c5d6b7",
+  "notes": "Sistemati i pulsanti Ruota, Ripristina e Chiudi nella schermata di ingrandimento pezzi: ora restano sempre ben sopra la barra di navigazione Android."
 }
