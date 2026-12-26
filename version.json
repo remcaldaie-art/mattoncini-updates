@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "2.0.6",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.0.6/Mattoncini.apk",
-  "sha256": "f40d476aec251a62ef0dd961512e60457c11a9d2e5f25a30806130bbf67cb488",
-  "notes": "Novità 2.0.6: nuova opzione «Includi pezzi adattabili» in Cosa puoi costruire, con l'elenco dei pezzi che puoi sostituire e i loro disegni."
+  "versionCode": 32,
+  "versionName": "2.1.0",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.1.0/Mattoncini.apk",
+  "sha256": "f86cdd3c72b3742388ef27dae7f54d05ea7266d85ed7ef83d6252327018b1823",
+  "notes": "Novità 2.1.0: nuova grafica ispirata a LEGO Builder, ricerca set e scanner QR, Continua a costruire, griglia Temi, nuovo lettore libretti con slider e tasto Apri in LEGO Builder, e riconoscimento migliorato dei colori e pezzi dalle foto."
 }
