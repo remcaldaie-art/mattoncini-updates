@@ -1,7 +1,7 @@
 {
-  "versionCode": 46,
-  "versionName": "2.4.5",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.4.5/Mattoncini.apk",
-  "sha256": "59667a6227d1e31e1543523a06b6255493efacb4214b97aa6db061af14d4d0e8",
-  "notes": "Novità 2.4.5: pezzi neri e scuri schiariti automaticamente nelle liste e nello zoom per distinguere subito fori e bordi."
+  "versionCode": 47,
+  "versionName": "2.4.6",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.4.6/Mattoncini.apk",
+  "sha256": "71fb3f54b08b8e4bb635c73e4c15ac745ae89ebf6b663efb01432c7b135e0781",
+  "notes": "Novità 2.4.6: tutti i tasti dell'app uniformati e riordinati, niente più tasti ovali giganti nelle schede dei set."
 }
