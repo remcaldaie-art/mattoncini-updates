@@ -1,7 +1,7 @@
 {
-  "versionCode": 45,
-  "versionName": "2.4.4",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.4.4/Mattoncini.apk",
-  "sha256": "e39ec64e064ffd74f5beafd50527b6be518d52990841a2ca46a9c080c9974ea7",
-  "notes": "Novità 2.4.4: rimossi i fogli di adesivi dalla lista pezzi, tolto il mattoncino grigio generico per le foto mancanti, nomi dei pezzi tradotti in italiano e lista ordinata per quantità."
+  "versionCode": 46,
+  "versionName": "2.4.5",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.4.5/Mattoncini.apk",
+  "sha256": "59667a6227d1e31e1543523a06b6255493efacb4214b97aa6db061af14d4d0e8",
+  "notes": "Novità 2.4.5: pezzi neri e scuri schiariti automaticamente nelle liste e nello zoom per distinguere subito fori e bordi."
 }
