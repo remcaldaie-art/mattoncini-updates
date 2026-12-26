@@ -1,7 +1,7 @@
 {
-  "versionCode": 43,
-  "versionName": "2.4.2",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.4.2/Mattoncini.apk",
-  "sha256": "15ca82c2a9a847181c10d421b55a2272a39f20c3e78703d9d40321d5bcf63751",
-  "notes": "Novità 2.4.2: pagine più compatte con meno scorrimento; nuovo tasto cestino su \"Continua a costruire\" per eliminare una costruzione iniziata con doppia conferma; barra in basso sistemata: Esplora, Collezioni e Costruisci restano su una sola riga."
+  "versionCode": 44,
+  "versionName": "2.4.3",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.4.3/Mattoncini.apk",
+  "sha256": "d63908057923f77eab09d585ea33ace0d8b29d3a3c254ff5d4caae6eea9f3edb",
+  "notes": "Novità 2.4.3: foto dei modelli molto più veloci da caricare grazie a miniature leggere, più download in parallelo e cache dedicata sul telefono."
 }
