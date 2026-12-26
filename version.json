@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "2.1.1",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.1.1/Mattoncini.apk",
-  "sha256": "8989af1117d52ffa4d0156a45d6ffc4afa4b5d3888268a9aa3e2b3e053d45f7b",
-  "notes": "Pulsanti diretti alle pagine esatte delle istruzioni su BrickInstructions, Brickset, Rebrickable (istruzioni e costruzioni alternative) e LegoBricksInstructions."
+  "versionCode": 34,
+  "versionName": "2.1.2",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.1.2/Mattoncini.apk",
+  "sha256": "0cf72475f72564f2d02841acecd4f936bfc2dd1f9bd96337ade53e220eb48d3c",
+  "notes": "Mostra su ogni set dei temi e della ricerca la percentuale e il numero di pezzi che mancano per costruirlo, e corregge il refuso 100%%."
 }
