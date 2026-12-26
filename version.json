@@ -1,7 +1,7 @@
 {
-  "versionCode": 38,
-  "versionName": "2.3.0",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.3.0/Mattoncini.apk",
-  "sha256": "86f6f4512c0ee6e9916805451adca604031dd00de354f2a067820caf12fb8c4b",
-  "notes": "Novità 2.3.0: riconoscimento foto solo con Gemini e catalogo offline (Brickognize rimosso); istruzioni con apertura diretta della pagina ufficiale LEGO e degli altri siti; nuovo pulsante \"Allega PDF dal telefono\" per salvare e leggere i tuoi libretti; nuova sezione \"Informazioni legali e crediti\" in Impostazioni."
+  "versionCode": 39,
+  "versionName": "2.3.1",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.3.1/Mattoncini.apk",
+  "sha256": "41276f7b0b40a5ef510621ada177e323645e6e6e4d382276aea136fa47d8a839",
+  "notes": "Novità 2.3.1: risolto il blocco di caricamento in Idee AI; costruzioni Idee AI grandi e proporzionate ai tuoi pezzi; schede compatte con anteprima, percentuale di pezzi usati e istruzioni passo passo; pulsanti Set reali / Idee AI allineati."
 }
