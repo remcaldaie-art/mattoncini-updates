@@ -1,7 +1,7 @@
 {
-  "versionCode": 41,
-  "versionName": "2.4.0",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.4.0/Mattoncini.apk",
-  "sha256": "e67f10cadf0a19a7ac2869601a72ea3f168e592743080a0771b18f021fcc7d86",
-  "notes": "Novità 2.4.0: Gemini ottimizzato (più veloce, nuovi tentativi automatici se la rete dà errore, memoria delle foto già analizzate e controllo più preciso sul catalogo); lettore QR sistemato su Galaxy Z Fold, più compatto, con i pulsanti Scatta foto QR e Scegli da galleria; suggerimento chiaro per trovare il link verde .pdf su Rebrickable."
+  "versionCode": 42,
+  "versionName": "2.4.1",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.4.1/Mattoncini.apk",
+  "sha256": "b6cb7778d2da7186c66d9561ba7b6f0eafe4aefc9f35aef560e2bd21bda43610",
+  "notes": "Novità 2.4.1: ingrandimento pezzi con rotazione libera di 360° con un dito, zoom con due dita e doppio tocco per ripristinare (tolti i pulsanti Ruota); pulsanti Ripristina e Chiudi spostati in alto, lontani dalla barra di navigazione Android; tolto il riquadro grigio dietro le foto dei pezzi."
 }
