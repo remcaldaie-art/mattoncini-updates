@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "2.1.2",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.1.2/Mattoncini.apk",
-  "sha256": "0cf72475f72564f2d02841acecd4f936bfc2dd1f9bd96337ade53e220eb48d3c",
-  "notes": "Mostra su ogni set dei temi e della ricerca la percentuale e il numero di pezzi che mancano per costruirlo, e corregge il refuso 100%%."
+  "versionCode": 35,
+  "versionName": "2.2.0",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.2.0/Mattoncini.apk",
+  "sha256": "0499b49d580333c86ccb09853131e38d63397bb5293186d4f046de484cdc10d8",
+  "notes": "Nuovo pulsante Fotografa istruzioni in Collezioni per leggere le pagine finali con l'elenco pezzi e le quantità da qualsiasi libretto (LEGO, AliExpress e compatibili), anche su più pagine."
 }
