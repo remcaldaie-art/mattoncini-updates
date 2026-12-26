@@ -1,7 +1,7 @@
 {
-  "versionCode": 50,
-  "versionName": "2.5.0",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.5.0/Mattoncini.apk",
-  "sha256": "9b529f8c8d5e05ee5bc8a6baf48bab9744372fbf32371229cc7687726a8f83eb",
-  "notes": "Novità 2.5.0: singoli mattoncini in vero 3D ruotabile a 360° e lettore QR sistemato su Galaxy Z Fold con lo scanner nativo di Google."
+  "versionCode": 51,
+  "versionName": "2.5.1",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.5.1/Mattoncini.apk",
+  "sha256": "d8c9887fde718800269ced1a3585f0976ad54ba55551d8c861992cacca03f0cf",
+  "notes": "Lettore QR sistemato per i nuovi codici LEGO (es. 0077253) con scanner Google auto-zoom e ML Kit sulle foto; caricamento mattoncini 3D molto più veloce."
 }
