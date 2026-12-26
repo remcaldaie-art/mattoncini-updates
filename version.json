@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "2.0.4",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.0.4/Mattoncini.apk",
-  "sha256": "2d0ca6dfb98e59b06b6eb619ac8bbf88330059dc7e6d455d9af4b9fcc98cecd6",
-  "notes": "Conteggio reale dei pezzi in home, nome vero del set e lettura codice dalle scatole LEGO."
+  "versionCode": 30,
+  "versionName": "2.0.5",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.0.5/Mattoncini.apk",
+  "sha256": "eca6c12c372f9b1b95975be476f7e530fbb0c3b6f50ee1a11d7f87dbe0c47ccf",
+  "notes": "Scheda Tutti i miei pezzi in home per unire tutti i set caricati con un tocco."
 }
