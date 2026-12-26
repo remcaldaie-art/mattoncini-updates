@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "2.2.2",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.2.2/Mattoncini.apk",
-  "sha256": "3e0578d5ed515b1e7a6a2d77ac646ccd10cd7dbbe82109451e8540ea57c5d6b7",
-  "notes": "Sistemati i pulsanti Ruota, Ripristina e Chiudi nella schermata di ingrandimento pezzi: ora restano sempre ben sopra la barra di navigazione Android."
+  "versionCode": 38,
+  "versionName": "2.3.0",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.3.0/Mattoncini.apk",
+  "sha256": "86f6f4512c0ee6e9916805451adca604031dd00de354f2a067820caf12fb8c4b",
+  "notes": "Novità 2.3.0: riconoscimento foto solo con Gemini e catalogo offline (Brickognize rimosso); istruzioni con apertura diretta della pagina ufficiale LEGO e degli altri siti; nuovo pulsante \"Allega PDF dal telefono\" per salvare e leggere i tuoi libretti; nuova sezione \"Informazioni legali e crediti\" in Impostazioni."
 }
