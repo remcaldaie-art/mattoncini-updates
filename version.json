@@ -1,7 +1,7 @@
 {
-  "versionCode": 39,
-  "versionName": "2.3.1",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.3.1/Mattoncini.apk",
-  "sha256": "41276f7b0b40a5ef510621ada177e323645e6e6e4d382276aea136fa47d8a839",
-  "notes": "Novità 2.3.1: risolto il blocco di caricamento in Idee AI; costruzioni Idee AI grandi e proporzionate ai tuoi pezzi; schede compatte con anteprima, percentuale di pezzi usati e istruzioni passo passo; pulsanti Set reali / Idee AI allineati."
+  "versionCode": 40,
+  "versionName": "2.3.2",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.3.2/Mattoncini.apk",
+  "sha256": "4a4d95571dba09a40d76bf3ca111f46c1edf16b8e8d161d7f126e03524f467d9",
+  "notes": "Novità 2.3.2: rimossa la scheda Idee AI, Cosa puoi costruire mostra direttamente i Set reali con foto e istruzioni vere; risolti i rallentamenti e i blocchi al tocco dei pulsanti con collezioni grandi."
 }
