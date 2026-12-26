@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "2.0.3",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.0.3/Mattoncini.apk",
-  "sha256": "eca419e85539505336c3f0e8d1b62fe849271e6d769afaeb6ee49ef125057465",
-  "notes": "Libretti controllati su tutti gli 80 set, scelta Meno mancanti / Più grandi, adesivi e minifigure corretti e vari bug risolti."
+  "versionCode": 29,
+  "versionName": "2.0.4",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.0.4/Mattoncini.apk",
+  "sha256": "2d0ca6dfb98e59b06b6eb619ac8bbf88330059dc7e6d455d9af4b9fcc98cecd6",
+  "notes": "Conteggio reale dei pezzi in home, nome vero del set e lettura codice dalle scatole LEGO."
 }
