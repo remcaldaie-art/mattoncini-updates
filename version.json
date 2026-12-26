@@ -1,7 +1,7 @@
 {
-  "versionCode": 40,
-  "versionName": "2.3.2",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.3.2/Mattoncini.apk",
-  "sha256": "4a4d95571dba09a40d76bf3ca111f46c1edf16b8e8d161d7f126e03524f467d9",
-  "notes": "Novità 2.3.2: rimossa la scheda Idee AI, Cosa puoi costruire mostra direttamente i Set reali con foto e istruzioni vere; risolti i rallentamenti e i blocchi al tocco dei pulsanti con collezioni grandi."
+  "versionCode": 41,
+  "versionName": "2.4.0",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.4.0/Mattoncini.apk",
+  "sha256": "e67f10cadf0a19a7ac2869601a72ea3f168e592743080a0771b18f021fcc7d86",
+  "notes": "Novità 2.4.0: Gemini ottimizzato (più veloce, nuovi tentativi automatici se la rete dà errore, memoria delle foto già analizzate e controllo più preciso sul catalogo); lettore QR sistemato su Galaxy Z Fold, più compatto, con i pulsanti Scatta foto QR e Scegli da galleria; suggerimento chiaro per trovare il link verde .pdf su Rebrickable."
 }
