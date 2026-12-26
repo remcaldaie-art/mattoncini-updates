@@ -1,7 +1,7 @@
 {
-  "versionCode": 49,
-  "versionName": "2.4.8",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.4.8/Mattoncini.apk",
-  "sha256": "1e6345781facb8cd0e4c0b06ba2dab9fa0cbdf1a5d514db53db4d704796f5052",
-  "notes": "Novità 2.4.8: solo il tasto Istruzioni sulle schede, note più piccole nel dettaglio del set e tasti subito visibili in alto."
+  "versionCode": 50,
+  "versionName": "2.5.0",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.5.0/Mattoncini.apk",
+  "sha256": "9b529f8c8d5e05ee5bc8a6baf48bab9744372fbf32371229cc7687726a8f83eb",
+  "notes": "Novità 2.5.0: singoli mattoncini in vero 3D ruotabile a 360° e lettore QR sistemato su Galaxy Z Fold con lo scanner nativo di Google."
 }
