@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
-  "versionName": "2.0.5",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.0.5/Mattoncini.apk",
-  "sha256": "eca6c12c372f9b1b95975be476f7e530fbb0c3b6f50ee1a11d7f87dbe0c47ccf",
-  "notes": "Scheda Tutti i miei pezzi in home per unire tutti i set caricati con un tocco."
+  "versionCode": 31,
+  "versionName": "2.0.6",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.0.6/Mattoncini.apk",
+  "sha256": "f40d476aec251a62ef0dd961512e60457c11a9d2e5f25a30806130bbf67cb488",
+  "notes": "Novità 2.0.6: nuova opzione «Includi pezzi adattabili» in Cosa puoi costruire, con l'elenco dei pezzi che puoi sostituire e i loro disegni."
 }
