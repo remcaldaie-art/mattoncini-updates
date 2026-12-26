@@ -1,7 +1,7 @@
 {
-  "versionCode": 51,
-  "versionName": "2.5.1",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.5.1/Mattoncini.apk",
-  "sha256": "d8c9887fde718800269ced1a3585f0976ad54ba55551d8c861992cacca03f0cf",
-  "notes": "Lettore QR sistemato per i nuovi codici LEGO (es. 0077253) con scanner Google auto-zoom e ML Kit sulle foto; caricamento mattoncini 3D molto più veloce."
+  "versionCode": 52,
+  "versionName": "2.5.2",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.5.2/Mattoncini.apk",
+  "sha256": "83d7dd726ef54b147c61e13e305947472e40a29cdc6e3c287cf307825a567438",
+  "notes": "Dopo la scansione del QR del libretto appare subito Aggiungi ai miei pezzi senza mostrare i pezzi mancanti; apertura della pagina molto più veloce."
 }
