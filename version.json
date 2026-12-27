@@ -1,7 +1,7 @@
 {
-  "versionCode": 58,
-  "versionName": "2.7.0",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.7.0/Mattoncini.apk",
-  "sha256": "39f6ed1cc0ff9a6a8b981519b00a9b31889da8bfb35347d243a27f91f595f70b",
-  "notes": "Nuovo tasto Aggiungi libretto PDF in I miei libretti: carica il PDF di un set iM.Master o compatibile e l'app legge da sola la pagina con l'elenco pezzi. In Cosa puoi costruire, il tasto + Libretti somma i pezzi dei libretti salvati a quelli delle foto."
+  "versionCode": 59,
+  "versionName": "2.8.0",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.8.0/Mattoncini.apk",
+  "sha256": "81894760f8a0aadcd076ac827fdb9f3897a52ab47a2695fbd3442aef86625237",
+  "notes": "Restyling grafico completo da vetrina con nuova schermata iniziale, schede dei modelli più curate con foto più grandi e badge colorati, nuova animazione di scansione per foto e PDF e nuova icona dell'app."
 }
