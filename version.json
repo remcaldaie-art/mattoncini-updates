@@ -1,7 +1,7 @@
 {
-  "versionCode": 69,
-  "versionName": "2.9.0",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.9.0/Mattoncini.apk",
-  "sha256": "de6d2734aa0ea4169069093f3784aeaf1acdc52d7008d3c9dea4bd8b440e5be6",
-  "notes": "Pulizia completa tasti e bug: tolto il doppione Tutti i miei pezzi da Collezioni, + Codice set ora funziona offline, conteggi sempre aggiornati senza doppioni, scelta Nuova collezione o Aggiungi, tutti i set visibili nei temi e testi tutti in italiano."
+  "versionCode": 70,
+  "versionName": "2.9.1",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.9.1/Mattoncini.apk",
+  "sha256": "23cf8099103321f0f5aff9676f50f4cf014d16c6fc933a054ab869ceceae3343",
+  "notes": "Risolto il blocco definitivo su \"Cerco i modelli compatibili...\" in Costruisci, bloccati i tocchi multipli che riaprivano la pagina e aggiunta la memoria rapida dei risultati così la schermata si apre all'istante."
 }
