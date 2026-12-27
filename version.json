@@ -1,7 +1,7 @@
 {
-  "versionCode": 70,
-  "versionName": "2.9.1",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.9.1/Mattoncini.apk",
-  "sha256": "23cf8099103321f0f5aff9676f50f4cf014d16c6fc933a054ab869ceceae3343",
-  "notes": "Risolto il blocco definitivo su \"Cerco i modelli compatibili...\" in Costruisci, bloccati i tocchi multipli che riaprivano la pagina e aggiunta la memoria rapida dei risultati così la schermata si apre all'istante."
+  "versionCode": 71,
+  "versionName": "2.9.2",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.9.2/Mattoncini.apk",
+  "sha256": "e28b0439c4cbff5c4787e532a46a81d747839a01cd224ef3bd43a30c939ae3ed",
+  "notes": "Sistemata la vista iniziale del 3D: ora anche i pezzi lunghi si aprono sempre interi e centrati sullo schermo con un buon margine, e Ripristina riporta alla vista intera."
 }
