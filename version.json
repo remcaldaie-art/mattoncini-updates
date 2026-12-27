@@ -1,7 +1,7 @@
 {
-  "versionCode": 62,
-  "versionName": "2.8.3",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.8.3/Mattoncini.apk",
-  "sha256": "de9f3f44a386db2f5b494d2a6b2e89bca5bf0f03768b1e4e742c74ec6f70b251",
-  "notes": "Percentuali e ordinamento nei temi anche dai libretti salvati, sbloccata la scansione su più foto con avanzamento reale e tasto Annulla, e riquadri luminosi stile Brickit direttamente sopra i pezzi riconosciuti nella foto."
+  "versionCode": 63,
+  "versionName": "2.8.4",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.8.4/Mattoncini.apk",
+  "sha256": "2a04cf773d4c19bf32c46c6f4ea704c5ed7702bcdfefc0f5b6751f3f02963892",
+  "notes": "Ripristinata la scansione foto veloce (rimosse le coordinate pesanti), schermata di scansione più pulita con anteprima grande e sistemato il tasto tagliato in basso."
 }
