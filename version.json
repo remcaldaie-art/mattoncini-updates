@@ -1,7 +1,7 @@
 {
-  "versionCode": 65,
-  "versionName": "2.8.6",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.8.6/Mattoncini.apk",
-  "sha256": "ab330dfa7c806070a0b264a62329473291efb6033f318c30fae69c433dca2066",
-  "notes": "Etichette più chiare tra pezzi totali e pezzi mancanti (es. \"58 pezzi totali · 89% tuoi · mancano 6\"), intestazione \"Pezzi mancanti\" e nomi dei pezzi ripuliti in italiano."
+  "versionCode": 66,
+  "versionName": "2.8.7",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.8.7/Mattoncini.apk",
+  "sha256": "1721a5e53b89651db5d1d7fa3b9dedbc612bf24537cd84e7f30cd968f961ae9f",
+  "notes": "Risolto il doppio conteggio dei libretti in Cosa puoi costruire (ogni libretto viene contato una sola volta) e aggiunto il tasto Togli libretti per azzerare o deselezionare subito i libretti."
 }
