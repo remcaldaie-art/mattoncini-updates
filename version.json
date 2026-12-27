@@ -1,7 +1,7 @@
 {
-  "versionCode": 61,
-  "versionName": "2.8.2",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.8.2/Mattoncini.apk",
-  "sha256": "9187c3c24da34c2746d8528c6116bccd44d116f67e450347b32a82f3cbc50bd4",
-  "notes": "Aggiunta barra di ricerca mirata dentro ogni tema (per nome o codice, ordinata per pezzi che hai)."
+  "versionCode": 62,
+  "versionName": "2.8.3",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.8.3/Mattoncini.apk",
+  "sha256": "de9f3f44a386db2f5b494d2a6b2e89bca5bf0f03768b1e4e742c74ec6f70b251",
+  "notes": "Percentuali e ordinamento nei temi anche dai libretti salvati, sbloccata la scansione su più foto con avanzamento reale e tasto Annulla, e riquadri luminosi stile Brickit direttamente sopra i pezzi riconosciuti nella foto."
 }
