@@ -1,7 +1,7 @@
 {
-  "versionCode": 67,
-  "versionName": "2.8.8",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.8.8/Mattoncini.apk",
-  "sha256": "8bdcdc88aab021a4969730ac7816fa96996c2285601e60ac7d8fa5118e27b04b",
-  "notes": "Risolto l'errore \"Questa collezione non c'è più\" in Vedi pezzi con soli libretti, tolta la falsa animazione di scansione in Cosa puoi costruire e sistemato Togli libretti per azzerare davvero i libretti selezionati."
+  "versionCode": 68,
+  "versionName": "2.8.9",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.8.9/Mattoncini.apk",
+  "sha256": "9b6e7e05af296df8738fe00786f4ae69833f365f59fc27b0ef52305e6843863f",
+  "notes": "Risolto il caricamento infinito e il conteggio a 0 pezzi aprendo Tutti i miei pezzi: ora carica subito tutti i libretti salvati e la ricerca non si blocca mai."
 }
