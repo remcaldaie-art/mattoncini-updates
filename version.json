@@ -1,7 +1,7 @@
 {
-  "versionCode": 66,
-  "versionName": "2.8.7",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.8.7/Mattoncini.apk",
-  "sha256": "1721a5e53b89651db5d1d7fa3b9dedbc612bf24537cd84e7f30cd968f961ae9f",
-  "notes": "Risolto il doppio conteggio dei libretti in Cosa puoi costruire (ogni libretto viene contato una sola volta) e aggiunto il tasto Togli libretti per azzerare o deselezionare subito i libretti."
+  "versionCode": 67,
+  "versionName": "2.8.8",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.8.8/Mattoncini.apk",
+  "sha256": "8bdcdc88aab021a4969730ac7816fa96996c2285601e60ac7d8fa5118e27b04b",
+  "notes": "Risolto l'errore \"Questa collezione non c'è più\" in Vedi pezzi con soli libretti, tolta la falsa animazione di scansione in Cosa puoi costruire e sistemato Togli libretti per azzerare davvero i libretti selezionati."
 }
