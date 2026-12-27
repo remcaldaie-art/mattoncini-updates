@@ -1,7 +1,7 @@
 {
-  "versionCode": 53,
-  "versionName": "2.5.3",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.5.3/Mattoncini.apk",
-  "sha256": "9bae98a8381f737847ea2e0bc0311b6aa52af6c540460469b048bb082e626643",
-  "notes": "Costruzioni alternative visibili solo sui set dal 95% in su (con avviso tra 95% e 99%) e tasto LEGO Builder sistemato senza tagli sullo schermo stretto."
+  "versionCode": 54,
+  "versionName": "2.5.4",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.5.4/Mattoncini.apk",
+  "sha256": "502531ac3ecc6974cf3148cdc7618423271c3f64f7427ff1c021108f797bb7d7",
+  "notes": "Analisi foto molto più veloce (fino a 3 foto in parallelo in un solo passaggio) e funzionante anche in background con notifica di avanzamento."
 }
