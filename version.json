@@ -1,7 +1,7 @@
 {
-  "versionCode": 55,
-  "versionName": "2.5.5",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.5.5/Mattoncini.apk",
-  "sha256": "c170a9ce00be114d62bcbf347bc98a7ec73df1fbf7b83fe76e12b76a02e9fc83",
-  "notes": "Zoom automatico in 4 riquadri per foto analizzati in parallelo: resta veloce ma riconosce molti più pezzi anche nei mucchi grandi."
+  "versionCode": 56,
+  "versionName": "2.5.6",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.5.6/Mattoncini.apk",
+  "sha256": "50b3571fac5b2521dac45005998503f353f2c4af9978200e87784b85d47e3123",
+  "notes": "Conteggio foto molto più preciso con Gemini 3.5 Flash Lite, scansione riga per riga e alias del catalogo per i pezzi comuni (tondini 1x1, tessere 1x2/2x2)."
 }
