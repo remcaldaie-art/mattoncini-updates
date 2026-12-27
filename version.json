@@ -1,7 +1,7 @@
 {
-  "versionCode": 60,
-  "versionName": "2.8.1",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.8.1/Mattoncini.apk",
-  "sha256": "c0e2bdedd43f37c2ec92fc135906a1f1efb1fba7b0ba779083e4781bed0707fd",
-  "notes": "Grafica moderna su tutte le schermate, intestazione su una riga senza tasti doppi, vere icone, barra inferiore fissa, riconoscimento foto dense potenziato e + Libretti funzionante in Cosa puoi costruire."
+  "versionCode": 61,
+  "versionName": "2.8.2",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.8.2/Mattoncini.apk",
+  "sha256": "9187c3c24da34c2746d8528c6116bccd44d116f67e450347b32a82f3cbc50bd4",
+  "notes": "Aggiunta barra di ricerca mirata dentro ogni tema (per nome o codice, ordinata per pezzi che hai)."
 }
