@@ -1,7 +1,7 @@
 {
-  "versionCode": 63,
-  "versionName": "2.8.4",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.8.4/Mattoncini.apk",
-  "sha256": "2a04cf773d4c19bf32c46c6f4ea704c5ed7702bcdfefc0f5b6751f3f02963892",
-  "notes": "Ripristinata la scansione foto veloce (rimosse le coordinate pesanti), schermata di scansione più pulita con anteprima grande e sistemato il tasto tagliato in basso."
+  "versionCode": 64,
+  "versionName": "2.8.5",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.8.5/Mattoncini.apk",
+  "sha256": "197b2c7a2221741d67f40f82a74d6b155aeb8298519edf9e220afd3f062b1e57",
+  "notes": "Spostato il selettore 3D / Foto in alto (sotto Ripristina e Chiudi) così non viene mai coperto dai tasti del telefono, e sistemati i margini delle schermate a tutto schermo."
 }
