@@ -1,7 +1,7 @@
 {
-  "versionCode": 68,
-  "versionName": "2.8.9",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.8.9/Mattoncini.apk",
-  "sha256": "9b6e7e05af296df8738fe00786f4ae69833f365f59fc27b0ef52305e6843863f",
-  "notes": "Risolto il caricamento infinito e il conteggio a 0 pezzi aprendo Tutti i miei pezzi: ora carica subito tutti i libretti salvati e la ricerca non si blocca mai."
+  "versionCode": 69,
+  "versionName": "2.9.0",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.9.0/Mattoncini.apk",
+  "sha256": "de6d2734aa0ea4169069093f3784aeaf1acdc52d7008d3c9dea4bd8b440e5be6",
+  "notes": "Pulizia completa tasti e bug: tolto il doppione Tutti i miei pezzi da Collezioni, + Codice set ora funziona offline, conteggi sempre aggiornati senza doppioni, scelta Nuova collezione o Aggiungi, tutti i set visibili nei temi e testi tutti in italiano."
 }
