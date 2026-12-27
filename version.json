@@ -1,7 +1,7 @@
 {
-  "versionCode": 52,
-  "versionName": "2.5.2",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.5.2/Mattoncini.apk",
-  "sha256": "83d7dd726ef54b147c61e13e305947472e40a29cdc6e3c287cf307825a567438",
-  "notes": "Dopo la scansione del QR del libretto appare subito Aggiungi ai miei pezzi senza mostrare i pezzi mancanti; apertura della pagina molto più veloce."
+  "versionCode": 53,
+  "versionName": "2.5.3",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.5.3/Mattoncini.apk",
+  "sha256": "9bae98a8381f737847ea2e0bc0311b6aa52af6c540460469b048bb082e626643",
+  "notes": "Costruzioni alternative visibili solo sui set dal 95% in su (con avviso tra 95% e 99%) e tasto LEGO Builder sistemato senza tagli sullo schermo stretto."
 }
