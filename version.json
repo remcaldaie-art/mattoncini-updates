@@ -1,7 +1,7 @@
 {
-  "versionCode": 56,
-  "versionName": "2.5.6",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.5.6/Mattoncini.apk",
-  "sha256": "50b3571fac5b2521dac45005998503f353f2c4af9978200e87784b85d47e3123",
-  "notes": "Conteggio foto molto più preciso con Gemini 3.5 Flash Lite, scansione riga per riga e alias del catalogo per i pezzi comuni (tondini 1x1, tessere 1x2/2x2)."
+  "versionCode": 57,
+  "versionName": "2.6.0",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.6.0/Mattoncini.apk",
+  "sha256": "18ccd35e2eab10fcf4b7da05f0bb6dfc525df96a72eff4b7eb932cdd8c656076",
+  "notes": "Nuova sezione I miei libretti: scansiona i libretti dal QR uno dopo l'altro, spuntane uno o più e scopri subito cosa puoi costruire con i loro pezzi esatti."
 }
