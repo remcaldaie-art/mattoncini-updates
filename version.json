@@ -1,7 +1,7 @@
 {
-  "versionCode": 59,
-  "versionName": "2.8.0",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.8.0/Mattoncini.apk",
-  "sha256": "81894760f8a0aadcd076ac827fdb9f3897a52ab47a2695fbd3442aef86625237",
-  "notes": "Restyling grafico completo da vetrina con nuova schermata iniziale, schede dei modelli più curate con foto più grandi e badge colorati, nuova animazione di scansione per foto e PDF e nuova icona dell'app."
+  "versionCode": 60,
+  "versionName": "2.8.1",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.8.1/Mattoncini.apk",
+  "sha256": "c0e2bdedd43f37c2ec92fc135906a1f1efb1fba7b0ba779083e4781bed0707fd",
+  "notes": "Grafica moderna su tutte le schermate, intestazione su una riga senza tasti doppi, vere icone, barra inferiore fissa, riconoscimento foto dense potenziato e + Libretti funzionante in Cosa puoi costruire."
 }
