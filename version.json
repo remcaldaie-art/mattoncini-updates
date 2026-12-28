@@ -1,7 +1,7 @@
 {
-  "versionCode": 75,
-  "versionName": "2.10.3",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.10.3/Mattoncini.apk",
-  "sha256": "8daa7af264a731cc1d331d7e7663a21d871bda060ad94ed0d8c0cb1b021775a0",
-  "notes": "Motore locale offline: risolto l'errore di lettura sulle foto con pavimento in legno e sistemata la scritta del pulsante Locale."
+  "versionCode": 76,
+  "versionName": "2.10.4",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.10.4/Mattoncini.apk",
+  "sha256": "d66b608e194babf93539a3732d9dd96c29d3fd44a0cfe95db0587ac69080c069",
+  "notes": "Scansione Locale più veloce e precisa: meno falsi pezzi sulle venature del legno e nessun pezzo diviso in due."
 }
