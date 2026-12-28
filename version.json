@@ -1,7 +1,7 @@
 {
-  "versionCode": 73,
-  "versionName": "2.10.1",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.10.1/Mattoncini.apk",
-  "sha256": "feb3565bb864158b436323af47ae640134fb2848112748e1ce58b13c1dba2283",
-  "notes": "Motore locale offline più veloce e preciso: legge la foto intera in un passaggio unico senza dividerla in 4 parti."
+  "versionCode": 74,
+  "versionName": "2.10.2",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.10.2/Mattoncini.apk",
+  "sha256": "f1458c213d88bdff867c4f40ed6dd000b36a8ed95a48c07f57ba61eca33d01b2",
+  "notes": "Motore locale offline: recuperati i mattoncini piccoli 1x1, i pezzi trasparenti e quelli simili al colore del legno."
 }
