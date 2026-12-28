@@ -1,7 +1,7 @@
 {
-  "versionCode": 76,
-  "versionName": "2.10.4",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.10.4/Mattoncini.apk",
-  "sha256": "d66b608e194babf93539a3732d9dd96c29d3fd44a0cfe95db0587ac69080c069",
-  "notes": "Scansione Locale più veloce e precisa: meno falsi pezzi sulle venature del legno e nessun pezzo diviso in due."
+  "versionCode": 77,
+  "versionName": "2.10.5",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.10.5/Mattoncini.apk",
+  "sha256": "02d9ccb43ff771531beddd9b123be2d42eeaa0b3a9488e43bd7cf675338fd80c",
+  "notes": "Corretto il blocco della scansione Locale (ora legge la foto veloce e pulita)."
 }
