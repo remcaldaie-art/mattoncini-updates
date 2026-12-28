@@ -1,7 +1,7 @@
 {
-  "versionCode": 71,
-  "versionName": "2.9.2",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.9.2/Mattoncini.apk",
-  "sha256": "e28b0439c4cbff5c4787e532a46a81d747839a01cd224ef3bd43a30c939ae3ed",
-  "notes": "Sistemata la vista iniziale del 3D: ora anche i pezzi lunghi si aprono sempre interi e centrati sullo schermo con un buon margine, e Ripristina riporta alla vista intera."
+  "versionCode": 72,
+  "versionName": "2.10.0",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.10.0/Mattoncini.apk",
+  "sha256": "db268983ef325688c5102288fca7fe42c95973ce378aa4e75334bb671c4c797c",
+  "notes": "Nuovo motore visivo locale offline (senza Gemini): scegli tra Locale (offline) e AI Gemini quando scansioni le foto dei mattoncini sfusi."
 }
