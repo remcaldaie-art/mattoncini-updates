@@ -1,7 +1,7 @@
 {
-  "versionCode": 77,
-  "versionName": "2.10.5",
-  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.10.5/Mattoncini.apk",
-  "sha256": "02d9ccb43ff771531beddd9b123be2d42eeaa0b3a9488e43bd7cf675338fd80c",
-  "notes": "Corretto il blocco della scansione Locale (ora legge la foto veloce e pulita)."
+  "versionCode": 78,
+  "versionName": "2.10.6",
+  "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.10.6/Mattoncini.apk",
+  "sha256": "57d0432794cd3c5acac292edfe1ca586929f057950709addbcffe1fc69127754",
+  "notes": "Scansione Locale tarata sulle foto vere: conta giusto anche sui mucchi, niente pezzi assurdi; Gemini non conta più i pezzi due volte."
 }
