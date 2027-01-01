@@ -2,6 +2,6 @@
   "versionCode": 80,
   "versionName": "2.10.8",
   "apkUrl": "https://github.com/remcaldaie-art/mattoncini-updates/releases/download/v2.10.8/Mattoncini.apk",
-  "sha256": "c38d303accd8c69e798523fd2c8fca422401683ac7934723303e4b02bfa3a1fc",
-  "notes": "Fotocamera sistemata (niente più schermo nero), la × cancella la foto, nuovo tasto Aggiungi dalla galleria, foto piene di pezzi lette senza errore."
+  "sha256": "d63bf33ef6e88cc5fc1b9dd5c75660046553fe8d65d54d92074880f9d17bef90",
+  "notes": "Nuova fotocamera più nitida, scansione in stile Brickit, foto piene di pezzi lette senza errore, corretti alcuni blocchi."
 }
